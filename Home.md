@@ -1,7 +1,7 @@
 
 
 ## 1. 기능테스트
-[기능테스트 wiki]()
+[기능테스트 wiki](https://github.com/Ketchop-Mojal-Project/front/wiki/%EA%B8%B0%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## 2. 화면설계서
 [소프트웨어 아키텍쳐 wiki]()
