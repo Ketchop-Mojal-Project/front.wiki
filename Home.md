@@ -13,4 +13,4 @@
 [주요기술 wiki](https://github.com/Ketchop-Mojal-Project/front/wiki/%EC%A3%BC%EC%9A%94%EA%B8%B0%EC%88%A0)
 
 ## 5. 코드 컨벤션
-[코드 컨벤션 wiki]()
+[코드 컨벤션 wiki](https://github.com/Ketchop-Mojal-Project/front/wiki/%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98)
