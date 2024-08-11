@@ -10,7 +10,7 @@
 [시스템 아키텍쳐 wiki](https://github.com/Ketchop-Mojal-Project/front/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
 
 ## 4. 주요기술
-[주요기술 wiki]()
+[주요기술 wiki](https://github.com/Ketchop-Mojal-Project/front/wiki/%EC%A3%BC%EC%9A%94%EA%B8%B0%EC%88%A0)
 
 ## 5. 코드 컨벤션
 [코드 컨벤션 wiki]()
